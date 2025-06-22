@@ -1,9 +1,6 @@
 rm(list=ls())
 options(stringsAsFactors = F) 
 
-Sys.setenv(GITHUB_PAT = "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")
-Sys.getenv("GITHUB_PAT")
-
 library(Seurat)
 library(SeuratData)
 library(ggplot2)
