@@ -1,7 +1,4 @@
 .libPaths()
-# [1] "/home/data/t080553/R/x86_64-pc-linux-gnu-library/4.3"
-# [2] "/refdir/Rlib"                                        
-# [3] "/usr/local/lib/R/library" 
 
 rm(list=ls())
 options(stringsAsFactors = F) 
