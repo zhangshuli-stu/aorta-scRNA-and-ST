@@ -35,8 +35,6 @@ library(tidyverse)
 library(tinyarray)
 library(CytoTRACE2)
 
-################## 配色选择 ################## 
-
 mycol <- colorRampPalette(brewer.pal(12, "Paired"))(ncluster)
 cols = brewer.pal(9, name = "RdPu")
 
