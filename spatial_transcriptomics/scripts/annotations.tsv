@@ -1,0 +1,31 @@
+dataset_id	cluster	major_group	program	confidence	evidence_markers	interpretation
+GSE352523	C00	VSMC / mural	Mural and extracellular matrix	Moderate; donor-dominated	ACTA2;TAGLN;COL3A1;FN1;COL1A2	Contractile markers plus broad matrix signal; M011 contributes nearly all spots.
+GSE352523	C01	VSMC / mural	Contractile mural	High broad program	TAGLN;RGS5;MYH10;ITGA8;TPM2	Mural signature reproduced across donors; pericyte abundance cannot be isolated from mixed spots.
+GSE352523	C02	Immune-rich mixed	Immunoglobulin and SPP1 with mural background	Moderate; donor-dominated	IGKC;JCHAIN;CD74;SPP1;IGHM	Immunoglobulin and inflammatory transcripts in mixed spots, primarily T018.
+GSE352523	C03	VSMC / mural	Immediate early response with mural background	Moderate; donor-dominated	NFKBIA;IER3;C11orf96;DEPP1;TAGLN	C018 dominated. Immediate early enrichment and low median depth make subtype identity uncertain.
+GSE352523	C04	Adipose / stromal	Adipose-rich and fibrovascular	High marker program; donor-dominated	PLIN1;ADIPOQ;FABP4;DCN;VWF	Adipose and fibrovascular transcripts in a mixed program with strong mural weights, mainly M012.
+GSE352523	C05	Mixed / unresolved	Low-depth heterogeneous	Low	CXCL8;NFKBIA;PECAM1;CD3D	Multiple atlas labels, low complexity and weak coherent lineage enrichment.
+GSE352523	C06	Blood / erythroid	Globin-enriched vascular	Moderate	HBA1;HBA2;RNASE1;VWF;DCN	Globin with vascular and stromal signals. Interpret as a spot program with blood RNA contribution.
+GSE352523	C07	Fibrovascular	Matrix-rich fibrovascular	High marker program; donor-dominated	COL1A1;COL3A1;LUM;PECAM1;CLDN5;PLVAP	Strong ECM and endothelial marker enrichment together with mural RNA, mainly M011.
+GSE352523	C08	VSMC / mural	CARTPT-enriched mural	Moderate; donor-dominated	CARTPT;CYTL1;LTBP2;PDGFRB;GAS6	T009 dominated. Descriptive mural spot program.
+GSE352523	C09	VSMC / mural	CYTL1 and LTBP2 mural	Moderate; donor-dominated	CYTL1;LTBP2;GAS6;MYH10;TAGLN	T004 dominated. Low median depth and mostly mural reference fit.
+GSE352523	C10	VSMC / mural	ACTA2 and CNN1 contractile	High broad program; donor-dominated	ACTA2;CNN1;MYLK;TAGLN;RGS5	Strong contractile markers, mainly M012.
+GSE352523	C11	VSMC / mural	RGS5 and MYLK mural	High broad program; donor-dominated	RGS5;MYLK;MYL9;ACTA2;CNN1	RGS5 enrichment with multiple contractile genes, mainly M017.
+GSE352523	C12	VSMC / mural	SPP1 and ECM with mural background	Moderate; donor-dominated	SPP1;RGS5;COL8A1;VCAN;TAGLN	Myeloid and matrix transcripts are also present; mainly T011.
+GSE352523	C13	Fibroblast / ECM	Inflammatory fibroblast and matrix	High broad program	DCN;SERPINF1;IGFBP6;CCDC80;CXCL8	Multiple fibroblast markers with inflammation in mixed spots.
+GSE352523	C14	Fibrovascular	DCN and ACKR1 outer-wall-like program	Moderate; donor-dominated	DCN;PODN;ACKR1;LYVE1;FABP4	Matrix, vessel-associated and myeloid markers in mixed spots, mainly M017.
+GSE352523	C15	Immune-rich mixed	Myeloid, matrix and globin	High marker program; donor-dominated	C1QA;C1QB;C1QC;S100A9;DCN;HBA2	Macrophage and inflammatory signals co-occur with stromal and blood transcripts, mainly T011.
+GSE352523	C16	Immune-rich mixed	Myeloid and immunoglobulin with stroma	High marker program; donor-dominated	C1QB;C1QC;CD163;IGKC;JCHAIN;DCN	Mixed immune and fibrovascular markers, mainly M012.
+GSE352523	C17	Neural-like	Peripheral nerve or Schwann-like spot program	Exploratory; small mixed cluster	SOX10;S100B;PLP1;MPZ;NRXN1	Multiple glial/nerve markers in 83 mixed spots; cell identity and anatomical structure need validation.
+GSE241870	C00	VSMC / mural	PLN and CNN1 contractile	High broad lineage	CNN1;PLN;MYOCD;NOTCH3;ITGA8	Nearly all cells transferred to mural lineage.
+GSE241870	C01	VSMC / mural	CARMN-enriched mural	High broad lineage	CARMN;CNN1;MYH11;ELN	Positive mural markers and majority mural transfer.
+GSE241870	C02	VSMC / mural	LTBP2 and ITGA10 mural	High broad lineage	LTBP2;ITGA10;COL8A1;PDGFRB;MYH11	Matrix and mural markers; broad lineage supported by reference.
+GSE241870	C03	VSMC / mural	CNN1 and COL8A1 mural	High broad lineage	CNN1;COL8A1;NOTCH3;ITGA8;MYH11	Contractile signal together with matrix genes.
+GSE241870	C04	VSMC / mural	CARTPT and CYTL1 enriched mural	High broad lineage; exploratory state	CARTPT;CYTL1;COL8A1;LTBP2;MYH11	CARTPT detected in a subset; no automatic equivalence to an authored cell subtype.
+GSE241870	C05	VSMC / mural	MYH11 and CNN1 contractile	High broad lineage	MYH11;CNN1;MYOCD;CALM3	The strong contractile signal remains at lower molecule depth.
+GSE241870	C06	Mixed / unresolved	Mural and fibroblast marker mixture	Provisional mixed	NOTCH3;PDGFRB;LUM;PODN;CCDC80;ADAMTS4	Combined mural and stromal expression. The current signatures do not resolve pericyte identity or a biological transition.
+GSE241870	C07	Myeloid	MS4A7 and FCER1G myeloid-rich	High broad lineage; heterogeneity retained	MS4A7;FCER1G;PECAM1;SERPINF1	Strong myeloid markers and majority macrophage transfer. PECAM1 is also prevalent.
+GSE241870	C08	Fibroblast / ECM	PI16 and SERPINF1 fibroblast	High broad lineage	PI16;SERPINF1;CCDC80;PODN;LUM	Several stromal markers and majority fibroblast transfer.
+GSE241870	C09	Endothelial	VWF and PECAM1 endothelium	High broad lineage	VWF;PECAM1;ROBO4;GPR4	High endothelial marker detection and reference concordance.
+GSE241870	C10	VSMC / mural	MKI67-positive mural-like	Exploratory; small cluster	MKI67;PSRC1;NOTCH3;MYH11	31 cells; cycling program and majority mural transfer.
+GSE241870	C11	Mixed / unresolved	Singleton	Unresolved	MKI67;MYH11	One cell; no population interpretation.
